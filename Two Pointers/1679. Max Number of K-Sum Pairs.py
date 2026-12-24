@@ -1,5 +1,5 @@
 class Solution:
-    def maxOperations(self, nums: List[int], k: int) -> int:
+    def maxOperations(self, nums: list[int], k: int) -> int:
         left = 0
         right = len(nums) - 1
         nums = sorted(nums)
